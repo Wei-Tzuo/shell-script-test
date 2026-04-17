@@ -1,0 +1,18 @@
+{"timestamp":249054,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"path_key":"clean","loadfail_reason":"File doesn't exist.","glean_timestamp":"1776421920754","can_load":"false"}}
+{"timestamp":249057,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"path_key":"recovery","can_load":"true","glean_timestamp":"1776421920757","loadfail_reason":"N/A"}}
+{"timestamp":249057,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"can_load":"true","loadfail_reason":"N/A","path_key":"recovery","glean_timestamp":"1776421920757"}}
+{"timestamp":249057,"category":"session_restore","name":"shutdown_success_session_startup","extra":{"shutdown_ok":"true","shutdown_reason":"final-state-write-incomplete","glean_timestamp":"1776421920757"}}
+{"timestamp":249392,"category":"webcompatreporting","name":"reason_dropdown","extra":{"setting":"required","glean_timestamp":"1776421921092"}}
+{"timestamp":249827,"category":"nimbus_events","name":"startup_database_consistency","extra":{"trigger":"startup","store_active_count":"29","total_store_count":"29","db_active_count":"29","total_db_count":"29","primary":"database","glean_timestamp":"1776421921526"}}
+{"timestamp":249955,"category":"jsonfile","name":"load_autofillprofiles","extra":{"value":"error_notfounderror","glean_timestamp":"1776421921654"}}
+{"timestamp":249972,"category":"doh","name":"state_rollback","extra":{"value":"null","glean_timestamp":"1776421921671"}}
+{"timestamp":250256,"category":"normandy","name":"enroll_failed_nimbus_experiment","extra":{"glean_timestamp":"1776421921955","reason":"feature-conflict","value":"expand-vertical-tabs-callout-existing-profiles"}}
+{"timestamp":250256,"category":"nimbus_events","name":"enroll_failed","extra":{"reason":"feature-conflict","experiment":"expand-vertical-tabs-callout-existing-profiles","glean_timestamp":"1776421921955"}}
+{"timestamp":250261,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1776421921961"}}
+{"timestamp":250273,"category":"containers","name":"container_profile_loaded","extra":{"containers":"4","glean_timestamp":"1776421921973"}}
+{"timestamp":250304,"category":"jsonfile","name":"load_logins","extra":{"glean_timestamp":"1776421922004","value":"error_notfounderror"}}
+{"timestamp":250305,"category":"upgrade_dialog","name":"trigger_reason","extra":{"value":"not-major","glean_timestamp":"1776421922004"}}
+{"timestamp":251597,"category":"nimbus_events","name":"database_write","extra":{"success":"true","glean_timestamp":"1776421923297"}}
+{"timestamp":254801,"category":"normandy","name":"expose_nimbus_experiment","extra":{"featureId":"newtabTrainhopAddon","value":"new-tab-14912026012151415-to-release-14703-14704","glean_timestamp":"1776421926501","branchSlug":"rollout"}}
+{"timestamp":254801,"category":"nimbus_events","name":"exposure","extra":{"branch":"rollout","glean_timestamp":"1776421926501","feature_id":"newtabTrainhopAddon","experiment":"new-tab-14912026012151415-to-release-14703-14704"}}
+{"timestamp":255671,"category":"doh","name":"state_shutdown","extra":{"glean_timestamp":"1776421927370","value":"null"}}

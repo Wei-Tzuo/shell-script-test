@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.Nautilus.desktop" score="98" last-seen="1776426102"/>
+    <application id="org.gnome.Settings.desktop" score="6" last-seen="1776097628"/>
+    <application id="gnome-initial-setup.desktop" score="105" last-seen="1776090362"/>
+    <application id="gkbd-keyboard-display.desktop" score="1" last-seen="1776097653"/>
+    <application id="yelp.desktop" score="1" last-seen="1776261873"/>
+    <application id="org.gnome.Terminal.desktop" score="1993" last-seen="1776426102"/>
+    <application id="firefox_firefox.desktop" score="856" last-seen="1776421927"/>
+    <application id="org.gnome.TextEditor.desktop" score="747" last-seen="1776422009"/>
+  </context>
+</application-state>

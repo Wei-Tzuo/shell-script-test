@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/wtz/log/cx7_update.log" added="2026-04-15T12:40:16.308720Z" modified="2026-04-17T10:33:22.856636Z" visited="2026-04-17T18:33:09.285075+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-04-17T10:33:22.856636Z" count="14"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/wtz/ex.sh" added="2026-04-15T12:42:28.307303Z" modified="2026-04-17T10:33:22.856636Z" visited="2026-04-17T18:33:09.284678+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-04-17T10:33:22.856635Z" count="12"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/wtz/update_CX7.sh" added="2026-04-15T12:42:42.309783Z" modified="2026-04-17T10:33:29.500731Z" visited="2026-04-17T18:33:27.239056+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-04-17T10:33:29.500730Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/wtz/README.md" added="2026-04-17T10:33:11.954259Z" modified="2026-04-17T10:33:29.500732Z" visited="2026-04-17T18:33:27.232043+08">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-04-17T10:33:29.500732Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
